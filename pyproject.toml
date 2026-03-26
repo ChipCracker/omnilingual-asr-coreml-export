@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omni-asr-export"
+version = "0.1.0"
+description = "Export Omni-ASR CTC models (wav2vec2, fairseq2) to CoreML"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "torchaudio>=2.0",
+    "numpy",
+    "coremltools>=7.0",
+    "sentencepiece",
+    "fairseq2>=0.6",
+    "requests",
+    "certifi",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+omni-asr-export = "omni_asr_export.export_coreml:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

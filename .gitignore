@@ -1,0 +1,19 @@
+# Models (too large for git — hosted on HuggingFace)
+*.mlpackage/
+*.mlmodelc/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
